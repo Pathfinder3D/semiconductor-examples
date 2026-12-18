@@ -1,0 +1,8 @@
+Equal-resistor voltage divider
+* SPDX-License-Identifier: Apache-2.0
+VDD in 0 1.8
+R1 in out 10k
+R2 out 0 10k
+.tran 10p 1n
+.meas tran v_mid FIND v(out) AT=500p
+.end

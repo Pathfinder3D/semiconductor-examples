@@ -1,0 +1,10 @@
+RC low-pass filter, 1.8 V step with a 2 ns time constant
+* SPDX-License-Identifier: Apache-2.0
+VIN in 0 PULSE(0 1.8 4n 1p 1p 8n 16n)
+R1 in out 10k
+C1 out 0 200f
+.tran 5p 16n
+.meas tran v_after_tau FIND v(out) AT=6n
+.meas tran v_before_fall FIND v(out) AT=12n
+.meas tran v_decay FIND v(out) AT=14n
+.end
